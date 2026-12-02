@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Start on sign-in",
+    "description": "Starts DeepSeek Harness when you sign in to Windows and leaves only the tray icon, without opening the main window. Tick \"Start on sign-in\" under Settings → General to turn it on or off, or use the config_autostart tool in chat. The launcher files stay on disk, so turning it back on needs no regeneration."
+  }
+}

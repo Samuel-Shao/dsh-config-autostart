@@ -1,0 +1,49 @@
+{
+  "name": "dsh-config-autostart",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Start the DSH desktop app at Windows logon with only the system tray icon: a config_autostart tool that owns the per-user logon entry, a launcher that hides the main window after it appears, and a Start on sign-in switch in Settings.",
+  "keywords": ["dsh-plugin", "deepseek-harness", "dsh", "autostart", "tray", "windows", "config"],
+  "license": "MIT",
+  "author": "Samuel-Shao",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Samuel-Shao/dsh-config-autostart.git"
+  },
+  "homepage": "https://github.com/Samuel-Shao/dsh-config-autostart#readme",
+  "os": ["win32"],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0",
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client/client.js",
+    "assets/boot-hide.ps1",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "screenshots.json",
+    "README.md",
+    "README.en.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}

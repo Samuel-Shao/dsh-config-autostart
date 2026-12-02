@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Start in the system tray">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#101418"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="13.25" fill="none" stroke="#2A3240" stroke-width="1.5"/>
+  <path d="M14 39v5c0 4.4 3.6 8 8 8h20c4.4 0 8-3.6 8-8v-5" fill="none" stroke="#E5E7EB" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M32 14v19" fill="none" stroke="#22C55E" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M25 26.5 32 34l7-7.5" fill="none" stroke="#22C55E" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

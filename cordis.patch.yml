@@ -1,0 +1,4 @@
+- insert:
+    - id: config-autostart
+      name: 'dsh-config-autostart'
+      config: {}
