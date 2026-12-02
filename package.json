@@ -27,6 +27,8 @@
     "index.js",
     "client/client.js",
     "assets/boot-hide.ps1",
+    "assets/icon-256.png",
+    "assets/screenshot-settings.png",
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
